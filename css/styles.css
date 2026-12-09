@@ -262,11 +262,13 @@ p {
   background-color: var(--color-surface);
   max-height: 0;
   overflow: hidden;
-  transition: max-height 0.2s ease;
+  visibility: hidden;
+  transition: max-height 0.2s ease, visibility 0.2s ease;
 }
 
 .nav-toggle:checked ~ .main-nav {
   max-height: 20rem;
+  visibility: visible;
 }
 
 .main-nav-list {
@@ -539,6 +541,7 @@ p {
     position: static;
     max-height: none;
     overflow: visible;
+    visibility: visible;
     background-color: transparent;
   }
 
