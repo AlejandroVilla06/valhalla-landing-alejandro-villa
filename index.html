@@ -9,6 +9,33 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Plus A: Tailwind CSS v3 (CDN con versión fija), solo para la sección #pricing -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: {
+        preflight: false,
+        container: false,
+      },
+      theme: {
+        extend: {
+          colors: {
+            bg: '#0D121C',
+            surface: '#1C2333',
+            footerbg: '#1E293B',
+            accent: '#D6F98A',
+            muted: '#8A93A6',
+            onaccent: '#0D121C',
+            error: '#FF6B6B',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
@@ -30,6 +57,7 @@
           <li><a href="#services">Servicios</a></li>
           <li><a href="#faq">Preguntas</a></li>
           <li><a href="#testimonials">Testimonios</a></li>
+          <li><a href="#pricing">Precios</a></li>
         </ul>
       </nav>
     </div>
@@ -214,6 +242,78 @@
           <a href="#testimonial-2" aria-label="Mostrar testimonio 2">2</a>
           <a href="#testimonial-3" aria-label="Mostrar testimonio 3">3</a>
         </nav>
+      </div>
+    </section>
+
+    <!-- Plus A: sección construida solo con clases de Tailwind CSS v3 -->
+    <section id="pricing" class="bg-bg py-16 md:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-accent font-semibold uppercase tracking-wide text-xs mb-2">Precios</p>
+        <h2 class="text-white text-3xl md:text-4xl font-bold font-sans max-w-xl">
+          Un plan para cada etapa de tu software
+        </h2>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          <div class="flex flex-col bg-surface rounded-3xl p-8">
+            <h3 class="text-white text-xl font-semibold font-sans">Básico</h3>
+            <p class="mt-4 flex items-baseline gap-1">
+              <span class="text-4xl font-bold text-white">$40</span>
+              <span class="text-sm text-muted">USD / repositorio / mes</span>
+            </p>
+            <ul class="mt-6 space-y-3 text-muted flex-1">
+              <li>1 repositorio incluido</li>
+              <li>Revisión automática mensual</li>
+              <li>Soporte por correo</li>
+            </ul>
+            <a
+              href="#faq"
+              class="mt-8 inline-flex items-center justify-center rounded-full bg-accent text-onaccent font-semibold py-3 px-6 hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Elegir Básico
+            </a>
+          </div>
+
+          <div class="relative flex flex-col bg-surface rounded-3xl p-8 ring-2 ring-accent sm:col-span-2 lg:col-span-1">
+            <span class="absolute -top-3 left-8 rounded-full bg-accent text-onaccent text-xs font-semibold px-3 py-1">
+              Más popular
+            </span>
+            <h3 class="text-white text-xl font-semibold font-sans">Pro</h3>
+            <p class="mt-4 flex items-baseline gap-1">
+              <span class="text-4xl font-bold text-white">$70</span>
+              <span class="text-sm text-muted">USD / mes</span>
+            </p>
+            <ul class="mt-6 space-y-3 text-muted flex-1">
+              <li>3 repositorios incluidos</li>
+              <li>Revisión automática semanal</li>
+              <li>Auditor asignado</li>
+            </ul>
+            <a
+              href="#faq"
+              class="mt-8 inline-flex items-center justify-center rounded-full bg-accent text-onaccent font-semibold py-3 px-6 hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Elegir Pro
+            </a>
+          </div>
+
+          <div class="flex flex-col bg-surface rounded-3xl p-8">
+            <h3 class="text-white text-xl font-semibold font-sans">Empresa</h3>
+            <p class="mt-4 flex items-baseline gap-1">
+              <span class="text-4xl font-bold text-white">$110</span>
+              <span class="text-sm text-muted">USD / mes</span>
+            </p>
+            <ul class="mt-6 space-y-3 text-muted flex-1">
+              <li>Repositorios ilimitados</li>
+              <li>Revisión continua</li>
+              <li>Soporte prioritario 24/7</li>
+            </ul>
+            <a
+              href="#faq"
+              class="mt-8 inline-flex items-center justify-center rounded-full bg-accent text-onaccent font-semibold py-3 px-6 hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Elegir Empresa
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
