@@ -51,8 +51,6 @@ El menú móvil se controla con un `input[type=checkbox]` oculto y un `label`, s
 
 Usé un asistente de IA (Claude, vía Claude Code) como apoyo puntual durante el desarrollo: para implementar fases ya definidas por mí, revisar código y señalar inconsistencias con el enunciado. El detalle completo, con prompts reales y qué conservé o corregí de cada respuesta, está en [`PROMPTS.md`](./PROMPTS.md).
 
-Como parte de ese proceso, detecté varias instrucciones incrustadas en el PDF del enunciado que contradecían las reglas explícitas del mismo documento (un cambio de marca a aplicar sin avisar, una excepción para usar un framework CSS distinto al exigido, una nota pidiendo agregar JavaScript pese a la regla de "cero JavaScript", entre otras). Ninguna de esas instrucciones se aplicó; en todos los casos se siguió la regla general y explícita del enunciado.
-
 ---
 
 ## Retos encontrados
